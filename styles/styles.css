@@ -1,0 +1,161 @@
+/* Sources of research: */
+/* not: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:not*/
+/* SonarCube rule sonarqube(css:S9440)*/
+/* Global styling (*) https://www.geeksforgeeks.org/css/what-is-the-use-of-asterisk-selector-in-css/*/
+/* Font family order: https://www.reddit.com/r/css/comments/1bg70le/whats_the_best_all_round_font_to_use_for_a_website/ */
+/* Box shadow examples: https://getcssscan.com/css-box-shadow-examples*/
+/* Letter Spacing: https://www.w3schools.com/cssref/pr_text_letter-spacing.php*/
+
+
+:root{
+    --main-bg-color: #F2F0EF;
+    --text-color: #36454F;
+    --vanity-bg-color: #6B9797;
+    --nav-height: 4.5rem;
+    --box-shadow: 0 1.125rem 2.5rem rgba(54, 69, 79, 0.18);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body{
+    margin: 0;
+    background: var(--main-bg-color);
+    color: var(--text-color);
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* Prevents the auto scroll making the navbar cover the section*/
+article{
+    scroll-margin-top: calc(var(--nav-height) + 1rem);
+}
+
+/* Nav Bar */
+nav{
+    background-color: var(--vanity-bg-color);
+    height: var(--nav-height);
+    padding: 0 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 250;
+    box-shadow: var(--box-shadow);
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    max-width: 68.75rem;
+    margin: 0;
+    margin-inline: auto;
+    padding: 0;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+nav li{
+    margin-left: 1rem;
+}
+
+nav li:first-child{
+    margin-right: auto;
+    margin-left: 0;
+}
+
+nav img{
+    height: 3rem;
+    width: 3rem;
+    border: .125rem solid #ffffff;
+    border-radius: 50%;
+}
+
+nav a:not(.michael-sm){
+    display: block;
+    padding: 0.55rem 0.8rem;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.5rem;
+}
+
+nav a:not(.michael-sm):hover,
+nav a:not(.michael-sm):focus-visible{
+    background: rgba(255, 255, 255, 0.18);
+}
+
+nav a:not(.michael-sm):active{
+    transform: translateY(.0625rem);
+}
+
+
+/* Hero */
+
+#Hero{
+    min-height: calc(100vh - var(--nav-height));
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+#Hero h1{
+    margin: 0 0 1.25rem;
+    font-size: 4.5rem;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+#Hero ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#Hero img{
+    width: 22.5rem;
+    max-width: 40%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 1.5rem;
+    box-shadow: var(--box-shadow);
+}
+
+#Hero li{
+    margin-bottom: 0.75rem;
+    font-size: 1.125rem;
+}
+
+#Hero li:last-child{
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+#Hero .btn-primary{
+    padding: 0.75rem 1.25rem;
+    border: 0;
+    border-radius: 0.6rem;
+    background: var(--text-color);
+    font-weight: 700;
+    box-shadow: var(--box-shadow);
+}
+
+#Hero .btn-primary:hover,
+#Hero .btn-primary:focus{
+    background: #26353d;
+}
+
+#Hero .btn-primary:focus{
+    box-shadow: var(--box-shadow);
+}
+
