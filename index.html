@@ -11,7 +11,8 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="styles/styles.css" />
-    <script src="scripts/myscripts.js"></script>
+    <!-- Function was failing, added defer to wait until buttons load for functions to work -->
+    <script defer src="scripts/myscripts.js"></script>
 
     <title>Data Visualisation CA2</title>
   </head>
@@ -43,47 +44,46 @@
     </article>
 
     <article id="About">
-      <img src="" alt="Michael With Societies" />
+      <img src="images/michael_group.jpg" alt="Michael With Societies" />
+      <div>
       <h2>About Me</h2>
-      <p>
-        My name is Michael, I am a 23 year old software developer from County
-        Wexford.
-      </p>
-      <p>
-        I am the Tallaght Societies Chairperson for the last two years as well
-        as the former webmaster for Media Society.
-      </p>
-      <p>
-        I am passionate about charity work, college societies, card games and
-        software development!
-      </p>
+        <ul>
+          <li>
+            My name is Michael, I am a 23 year old software developer from County
+            Wexford.
+          </li>
+          <li>
+            I am the Tallaght Societies Chairperson for the last two years as well
+            as the former webmaster for Media Society.
+          </li>
+          <li>
+            I am passionate about charity work, college societies, card games and
+            software development!
+          </li>
+        </ul>
+      </div>
     </article>
 
     <article id="Education">
-      <table class="education_table">
-        <thead>
-          <tr>
-            <th scope="col">Year 1</th>
-            <th scope="col">Year 2</th>
-            <th scope="col">Year 3</th>
-            <th scope="col">Year 4</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="row-9">Module 1</td>
-            <td class="row-3">Grade</td>
-          </tr>
-          <tr>
-            <td class="row-9">Module 2</td>
-            <td class="row-3">Grade</td>
-          </tr>
-          <tr>
-            <td class="row-9">Module 3</td>
-            <td class="row-3">Grade</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="year-selector" aria-label="Choose an academic year">
+        <button type="button" class="year-button" id="year1-button" aria-pressed="false">Year 1</button>
+        <button type="button" class="year-button" id="year2-button" aria-pressed="false">Year 2</button>
+        <button type="button" class="year-button" id="year3-button" aria-pressed="false">Year 3</button>
+        <button type="button" class="year-button" id="year4-button" aria-pressed="false">Year 4</button>
+      </div>
+
+      <!-- Table was jumping around when different amount of rows generated, wrapped in div for static placement-->
+      <div class="education_table_wrapper">
+        <table class="education_table">
+          <thead>
+            <tr>
+              <th scope="col">Module</th>
+              <th scope="col">Grade</th>
+            </tr>
+          </thead>
+          <tbody id="education-tbody"></tbody>
+        </table>
+      </div>
     </article>
 
     <!-- Javascript function to render cards based off an array of objects?-->

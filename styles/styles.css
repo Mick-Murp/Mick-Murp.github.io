@@ -5,11 +5,13 @@
 /* Font family order: https://www.reddit.com/r/css/comments/1bg70le/whats_the_best_all_round_font_to_use_for_a_website/ */
 /* Box shadow examples: https://getcssscan.com/css-box-shadow-examples*/
 /* Letter Spacing: https://www.w3schools.com/cssref/pr_text_letter-spacing.php*/
+/* Aria Pressed: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-pressed */
 
 
 :root{
     --main-bg-color: #F2F0EF;
     --text-color: #36454F;
+    --text-light: #FFFFFF;
     --vanity-bg-color: #6B9797;
     --nav-height: 4.5rem;
     --box-shadow: 0 1.125rem 2.5rem rgba(54, 69, 79, 0.18);
@@ -79,7 +81,7 @@ nav img{
 nav a:not(.michael-sm){
     display: block;
     padding: 0.55rem 0.8rem;
-    color: #ffffff;
+    color: var(--text-light);
     font-weight: 600;
     text-decoration: none;
     border-radius: 0.5rem;
@@ -159,3 +161,84 @@ nav a:not(.michael-sm):active{
     box-shadow: var(--box-shadow);
 }
 
+/* About Section */
+
+#About{
+    min-height: calc(100vh - var(--nav-height));
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+#About img{
+    width: 22.5rem;
+    max-width: 40%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 1.5rem;
+    box-shadow: var(--box-shadow);
+}
+
+#About ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#About li{
+    margin-bottom: 0.75rem;
+    font-size: 1.125rem;
+}
+
+/* Education Section */
+
+#Education {
+    min-height: calc(100vh - var(--nav-height));
+    /* Nav bar scroll left this too high, had to adjust specifically here */
+    scroll-margin-top: calc(var(--nav-height) - 2rem);
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    display: flex;
+    flex-direction: column; /* Stack the buttons above the table */
+    align-items: stretch;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.year-button[aria-pressed="true"]{
+    background: var(--vanity-bg-color);
+    border-color: var(--vanity-bg-color);
+    color: var(--text-light);
+    font-weight: 700;
+}
+
+.education_table{
+    width: 100%;
+    background: #ffffff;
+    box-shadow: var(--box-shadow);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.education_table th,
+.education_table td{
+    padding: 1rem 1.25rem;
+    border: 0.0625rem solid #d8dede;
+    text-align: left;
+}
+
+.education_table th{
+    background: var(--vanity-bg-color);
+    color: var(--text-light);
+    font-weight: 700;
+}
+
+.education_table_wrapper{
+    height: 50rem;
+}
