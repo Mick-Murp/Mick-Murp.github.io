@@ -252,6 +252,30 @@ nav .dark-light:active {
   gap: 1rem;
 }
 
+.year-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.year-button {
+  min-height: 2.75rem;
+  padding: 0.55rem 1rem;
+  border: 0.0625rem solid var(--border-color);
+  border-radius: 0.5rem;
+  background: var(--surface-color);
+  color: var(--text-color);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.year-button:hover,
+.year-button:focus-visible {
+  border-color: var(--vanity-bg-color);
+  background: var(--main-bg-color);
+}
+
 .year-button[aria-pressed="true"] {
   background: var(--vanity-bg-color);
   border-color: var(--vanity-bg-color);
@@ -371,6 +395,12 @@ nav .dark-light:active {
   padding: 3rem 0;
 }
 
+#Experience {
+  max-width: 71.75rem;
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
 .timeline {
   position: relative;
   width: calc(100% - 3rem);
@@ -429,43 +459,16 @@ nav .dark-light:active {
   box-shadow: var(--box-shadow);
 }
 
-#Placement .content h2 {
+#Placement .content h2,
+#Experience .content h2 {
   margin: 0 0 0.75rem;
   font-size: 1.5rem;
   font-weight: 700;
 }
 
-#Placement .content p:last-child {
+#Placement .content p:last-child,
+#Experience .content p:last-child {
   margin-bottom: 0;
-}
-
-@media screen and (max-width: 600px) {
-  #Placement {
-    padding: 2rem 0;
-  }
-
-  .project-slide {
-    padding-inline: 3rem;
-  }
-
-  .timeline::after {
-    left: 12px;
-  }
-
-  .timeline-container {
-    width: 100%;
-    padding-left: 2.5rem;
-    padding-right: 0;
-  }
-
-  .left::after,
-  .right::after {
-    left: 0;
-  }
-
-  .right {
-    left: 0;
-  }
 }
 
 /* Skills and achievements */
@@ -775,4 +778,199 @@ nav .dark-light:active {
 .footer-content a:focus-visible {
   background: rgba(255, 255, 255, 0.18);
   color: var(--text-light);
+}
+
+/* Mobile layout */
+
+/* 768px for tablets, 600px for phones*/
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 4.5rem;
+  }
+
+  nav {
+    padding-inline: 0.75rem;
+  }
+
+  nav ul {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+  }
+
+  nav li,
+  nav li:first-child {
+    flex: 0 0 auto;
+    margin-inline: 0;
+  }
+
+  nav li:first-child {
+    margin-right: 0.25rem;
+  }
+
+  nav a:not(.michael-sm),
+  nav .dark-light {
+    white-space: nowrap;
+  }
+
+  #Hero,
+  #About {
+    min-height: auto;
+    gap: 2.5rem;
+    padding: 3rem 1.25rem;
+  }
+
+  #Education,
+  #Projects,
+  #Skills,
+  #Contact {
+    min-height: auto;
+    padding: 3rem 1.25rem;
+  }
+
+  #Projects {
+    padding-inline: 0.75rem;
+  }
+
+  .project-slide {
+    padding-inline: 3.5rem;
+  }
+
+  #Skills {
+    grid-template-columns: 1fr;
+  }
+
+  #Contact {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact h2 {
+    font-size: 2.5rem;
+  }
+
+  .contact,
+  .contact-form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  nav img {
+    height: 2.75rem;
+    width: 2.75rem;
+  }
+
+  #Hero,
+  #About {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #Hero img,
+  #About img {
+    width: 100%;
+    max-width: 18rem;
+    align-self: center;
+  }
+
+  #About img {
+    order: 2;
+  }
+
+  #Hero li,
+  #About li {
+    font-size: 1rem;
+  }
+
+  .year-selector {
+    display: grid;
+  }
+
+  .year-button {
+    width: 100%;
+  }
+
+  .education_table_wrapper {
+    height: auto;
+  }
+
+  .education_table th,
+  .education_table td {
+    padding: 0.75rem;
+  }
+
+  #Experience {
+    padding: 2rem 0;
+  }
+
+  .timeline {
+    width: calc(100% - 2rem);
+  }
+
+  .timeline::after {
+    left: 12px;
+  }
+
+  .timeline-container,
+  .right {
+    left: 0;
+    width: 100%;
+  }
+
+  .timeline-container {
+    padding-left: 2.5rem;
+    padding-right: 0;
+  }
+
+  .left::after,
+  .right::after {
+    left: 0;
+  }
+
+  .project-slide {
+    padding: 1rem 2.75rem;
+  }
+
+  #projectCarousel .carousel-control-prev,
+  #projectCarousel .carousel-control-next {
+    width: 2.25rem;
+  }
+
+  #projectCarousel .carousel-control-prev-icon,
+  #projectCarousel .carousel-control-next-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .project-card .card-title {
+    font-size: 1.25rem;
+  }
+
+  .content {
+    padding: 1.25rem;
+  }
+
+  #Experience .content h2 {
+    font-size: 1.25rem;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dialog-heading {
+    padding: 1rem;
+  }
+
+  .modal-contact-form {
+    padding: 1rem;
+  }
 }
