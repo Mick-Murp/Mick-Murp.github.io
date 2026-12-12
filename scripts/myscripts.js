@@ -92,3 +92,29 @@ document.getElementById("year3-button").addEventListener("click", showYear3);
 document.getElementById("year4-button").addEventListener("click", showYear4);
 
 showYear(1);
+
+
+// Gets button and the websites saved current theme (Dark or Light mode)
+const light_dark_mode = document.getElementById("dark-light");
+const currentTheme = localStorage.getItem("theme");
+
+// Checks if the theme has a dark value or if the users system preference is the same as dark mode
+let isDark =
+  currentTheme === "dark" ||
+  (currentTheme === null &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches);
+
+// Flips from light to dark or vice versa 
+function updateTheme() {
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+  light_dark_mode.setAttribute("aria-pressed", String(isDark));
+}
+
+updateTheme();
+
+// Flips the boolean then runs the update function, saves the boolean as either dark or light for when page refreshes and needs to know
+light_dark_mode.addEventListener("click", () => {
+  isDark = !isDark;
+  updateTheme();
+  localStorage.setItem("theme", isDark ? "dark" : "light");
+});

@@ -19,7 +19,11 @@
   <body>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a class="michael-sm" href="#Hero"><img src="images/michael_small.jpg" alt="Michael Small" /></a></li>
+        <li>
+          <a class="michael-sm" href="#Hero"
+            ><img src="images/michael_small.jpg" alt="Michael Small"
+          /></a>
+        </li>
         <li><a href="#Hero">Home</a></li>
         <li><a href="#About">About</a></li>
         <li><a href="#Education">Education</a></li>
@@ -27,6 +31,16 @@
         <li><a href="#Experience">Experience</a></li>
         <li><a href="#Skills">Skills</a></li>
         <li><a href="#Contact">Contact</a></li>
+        <li>
+          <button
+            type="button"
+            id="dark-light"
+            class="dark-light"
+            aria-pressed="false"
+          >
+            Dark mode
+          </button>
+        </li>
       </ul>
     </nav>
 
@@ -37,7 +51,9 @@
           <li>I am a 4th year software development student.</li>
           <li>Former Mastercard intern.</li>
           <li>Aspiring backend engineer.</li>
-          <li><button type="submit" class="btn btn-primary">Hire Me!</button></li>
+          <li>
+            <button type="submit" class="btn btn-primary">Hire Me!</button>
+          </li>
         </ul>
       </div>
       <img src="images/michael_small.jpg" alt="Michael" />
@@ -46,19 +62,19 @@
     <article id="About">
       <img src="images/michael_group.jpg" alt="Michael With Societies" />
       <div>
-      <h2>About Me</h2>
+        <h2>About Me</h2>
         <ul>
           <li>
-            My name is Michael, I am a 23 year old software developer from County
-            Wexford.
+            My name is Michael, I am a 23 year old software developer from
+            County Wexford.
           </li>
           <li>
-            I am the Tallaght Societies Chairperson for the last two years as well
-            as the former webmaster for Media Society.
+            I am the Tallaght Societies Chairperson for the last two years as
+            well as the former webmaster for Media Society.
           </li>
           <li>
-            I am passionate about charity work, college societies, card games and
-            software development!
+            I am passionate about charity work, college societies, card games
+            and software development!
           </li>
         </ul>
       </div>
@@ -66,10 +82,38 @@
 
     <article id="Education">
       <div class="year-selector" aria-label="Choose an academic year">
-        <button type="button" class="year-button" id="year1-button" aria-pressed="false">Year 1</button>
-        <button type="button" class="year-button" id="year2-button" aria-pressed="false">Year 2</button>
-        <button type="button" class="year-button" id="year3-button" aria-pressed="false">Year 3</button>
-        <button type="button" class="year-button" id="year4-button" aria-pressed="false">Year 4</button>
+        <button
+          type="button"
+          class="year-button"
+          id="year1-button"
+          aria-pressed="false"
+        >
+          Year 1
+        </button>
+        <button
+          type="button"
+          class="year-button"
+          id="year2-button"
+          aria-pressed="false"
+        >
+          Year 2
+        </button>
+        <button
+          type="button"
+          class="year-button"
+          id="year3-button"
+          aria-pressed="false"
+        >
+          Year 3
+        </button>
+        <button
+          type="button"
+          class="year-button"
+          id="year4-button"
+          aria-pressed="false"
+        >
+          Year 4
+        </button>
       </div>
 
       <!-- Table was jumping around when different amount of rows generated, wrapped in div for static placement-->
@@ -96,10 +140,16 @@
                 <div class="card-body">
                   <h5 class="card-title">Pep and Step: Online Shoe Store</h5>
                   <p class="card-text">
-                    As part of my second year studies, my team and I created an online ecommerce shoestore using the django framework hosted on PythonAnywhere.
+                    As part of my second year studies, my team and I created an
+                    online ecommerce shoestore using the django framework hosted
+                    on PythonAnywhere.
                   </p>
                   <span class="badge">Django</span>
-                  <a href="https://github.com/Mick-Murp/SDev4-Project" class="btn btn-primary">Repo</a>
+                  <a
+                    href="https://github.com/Mick-Murp/SDev4-Project"
+                    class="btn btn-primary"
+                    >Repo</a
+                  >
                 </div>
               </div>
             </div>
@@ -110,13 +160,18 @@
                 <div class="card-body">
                   <h5 class="card-title">Media Society Website</h5>
                   <p class="card-text">
-                    As part of being Media Society Webmaster, I created their website using react and tailwind css.
+                    As part of being Media Society Webmaster, I created their
+                    website using react and tailwind css.
                   </p>
                   <div>
                     <span class="badge">React</span>
                     <span class="badge">Tailwind</span>
                   </div>
-                  <a href="https://github.com/Mick-Murp/media_society_website" class="btn btn-primary">Repo</a>
+                  <a
+                    href="https://github.com/Mick-Murp/media_society_website"
+                    class="btn btn-primary"
+                    >Repo</a
+                  >
                 </div>
               </div>
             </div>
@@ -127,7 +182,9 @@
                 <div class="card-body">
                   <h5 class="card-title">BleedLess</h5>
                   <p class="card-text">
-                    During my second year I particpated in a hackathon producing a technology to reduce medicine waste and detect bleeding problems early.
+                    During my second year I particpated in a hackathon producing
+                    a technology to reduce medicine waste and detect bleeding
+                    problems early.
                   </p>
                   <span class="badge">Python</span>
                   <!-- I lost the repo URL for this project, it does exist I swear-->
@@ -142,8 +199,10 @@
                 <div class="card-body">
                   <h5 class="card-title">Guardian Search</h5>
                   <p class="card-text">
-                    For a final year module I created an Destiny 2 chracter searcher using the Bungie API with the Blazor C# framework
-                    whilst also creating a proxy with docker to handle private API keys.
+                    For a final year module I created an Destiny 2 chracter
+                    searcher using the Bungie API with the Blazor C# framework
+                    whilst also creating a proxy with docker to handle private
+                    API keys.
                   </p>
                   <div>
                     <span class="badge">Blazor</span>
@@ -151,17 +210,29 @@
                     <span class="badge">Docker</span>
                   </div>
                   <!-- I lost the repo URL for this project, it does exist I swear-->
-                  <a href="https://github.com/Mick-Murp/Blazor_CA3" class="btn btn-primary">Repo</a>
+                  <a
+                    href="https://github.com/Mick-Murp/Blazor_CA3"
+                    class="btn btn-primary"
+                    >Repo</a
+                  >
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <button class="carousel-control-prev" href="#projectCarousel" data-slide="prev">
+        <button
+          class="carousel-control-prev"
+          href="#projectCarousel"
+          data-slide="prev"
+        >
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
           <span class="sr-only">Previous</span>
         </button>
-        <button class="carousel-control-next" href="#projectCarousel" data-slide="next">
+        <button
+          class="carousel-control-next"
+          href="#projectCarousel"
+          data-slide="next"
+        >
           <span class="carousel-control-next-icon" aria-hidden="true"></span>
           <span class="sr-only">Next</span>
         </button>
@@ -176,8 +247,9 @@
             <h2>Mastercard - Software Engineer Intern</h2>
             <span class="badge">Feb - July 2026</span>
             <p>
-              During my second semester of 3rd year I worked with Mastercard automating their backend testing and deployment with the use of Karate API
-              test and the Jenkins Pipeline system.
+              During my second semester of 3rd year I worked with Mastercard
+              automating their backend testing and deployment with the use of
+              Karate API test and the Jenkins Pipeline system.
             </p>
           </div>
         </div>
@@ -187,17 +259,20 @@
             <h2>Eolas Technologies</h2>
             <span class="badge">May - August 2025</span>
             <p>
-              During the summer of my 2nd year I worked with an I.T company servicing multiple second and third level education institues across the Greater Dublin Area.
+              During the summer of my 2nd year I worked with an I.T company
+              servicing multiple second and third level education institues
+              across the Greater Dublin Area.
             </p>
           </div>
         </div>
-        
+
         <div class="timeline-container left">
           <div class="content">
             <h2>Whizzy Internet</h2>
             <span class="badge">Jan - May 2023</span>
             <p>
-              For work placement in my PLC program I worked with my local ISP helping assit the physical network across Gorey.
+              For work placement in my PLC program I worked with my local ISP
+              helping assist the physical network across Gorey.
             </p>
           </div>
         </div>
@@ -206,19 +281,45 @@
 
     <article id="Skills">
       <div id="SkillsDiv">
-        <ul>
-          <li>Skill 1</li>
-          <li>Skill 2</li>
-          <li>Skill 3</li>
-        </ul>
+        <article class="card skills-card">
+          <h2>Skills</h2>
+          <ul class="skills-list">
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Git & GitHub</li>
+            <li>Problem Solving</li>
+            <li>Teamwork</li>
+          </ul>
+        </article>
       </div>
 
       <div id="AchieveDiv">
-        <ul>
-          <li>Achievement 1</li>
-          <li>Achievement 2</li>
-          <li>Achievement 3</li>
-        </ul>
+        <h2>Achievements</h2>
+        <article class="card achievement-card">
+          <span>2026</span>
+          <h3>B.I.C.S : Best New Society</h3>
+          <p>
+            Media Society won the award for best new society across all of
+            Ireland, the website was a key factor in this decision.
+          </p>
+        </article>
+        <article class="card achievement-card">
+          <span>2025</span>
+          <h3>AWS & TUH Hackathon: Best Technology Award</h3>
+          <p>
+            My team and I won an award for best technology with our adaptive
+            call bell system.
+          </p>
+        </article>
+        <article class="card achievement-card">
+          <span>2024</span>
+          <h3>AWS & TUH Hackathon: Most Innovative Solution</h3>
+          <p>
+            My team and I also won an award for most innovative solution for our
+            project BleedLess on helping patients with bleeding disorders.
+          </p>
+        </article>
       </div>
     </article>
 
@@ -238,17 +339,11 @@
         </div>
         <div class="form-group">
           <label for="Message">Password</label>
-          <input
-            type="text"
-            class="form-control"
-            id="Message"
-          />
+          <input type="text" class="form-control" id="Message" />
         </div>
         <div class="form-group form-check">
           <input type="checkbox" class="form-check-input" id="exampleCheck1" />
-          <label class="form-check-label" for="exampleCheck1"
-            >Send Email</label
-          >
+          <label class="form-check-label" for="exampleCheck1">Send Email</label>
         </div>
         <button type="submit" class="btn btn-primary">Submit</button>
       </form>
