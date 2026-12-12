@@ -2,26 +2,40 @@
 
 const yearGrades = {
   year1: [
-    { module: "Module 1", grade: "Grade 1" },
-    { module: "Module 2", grade: "Grade 2" },
-    { module: "Module 3", grade: "Grade 3" },
-    { module: "Module 4", grade: "Grade 4" },
-    { module: "Module 5", grade: "Grade 5" },
-    { module: "Module 6", grade: "Grade 6" },
-    { module: "Module 7", grade: "Grade 7" },
-    { module: "Module 8", grade: "Grade 8" },
-    { module: "Module 9", grade: "Grade 9" },
-    { module: "Module 10", grade: "Grade 10" },
-    { module: "Module 11", grade: "Grade 11" },
-    { module: "Module 12", grade: "Grade 12" },
+    { module: "Software Development 1", grade: "A" },
+    { module: "Critical Skills Development", grade: "A" },
+    { module: "Computer Architecture", grade: "A" },
+    { module: "Discrete Mathematics 1", grade: "B+" },
+    { module: "Visual Design and User Experience", grade: "B+" },
+    { module: "Business & Information Systems ", grade: "B-" },
+    { module: "Software Development 2", grade: "A" },
+    { module: "Database Fundamentals", grade: "A" },
+    { module: "Statistics", grade: "A" },
+    { module: "Operating Systems Fundamentals", grade: "A" },
+    { module: "Social Media Communications", grade: "B+" },
+    { module: "Systems Analysis ", grade: "C+" },
   ],
   year2: [
-    { module: "Module 4", grade: "Grade 1" },
-    { module: "Module 5", grade: "Grade 2" },
+    { module: "Discrete Mathematics 2", grade: "A" },
+    { module: "Software Quality Assurance and Testing", grade: "A" },
+    { module: "Software Development 3", grade: "B+" },
+    { module: "Advanced Database Technologies", grade: "B+" },
+    { module: "Network Fundamentals", grade: "B+" },
+    { module: "Client-Side Web Development", grade: "B+" },
+    { module: "Software Development 4", grade: "A" },
+    { module: "Routing & Switching Essentials", grade: "A" },
+    { module: "Management Science", grade: "A" },
+    { module: "Information Security", grade: "B+" },
+    { module: "Project", grade: "B+" },
+    { module: "Data Administration and Analysis", grade: "B" },
   ],
   year3: [
-    { module: "Module 6", grade: "Grade 1" },
-    { module: "Module 7", grade: "Grade 2" },
+    { module: "Operating Systems", grade: "A3" },
+    { module: "Big Data Technologies", grade: "B2" },
+    { module: "Sustainable Data Structures and Algorithms", grade: "B1" },
+    { module: "Digital Transformation", grade: "A1" },
+    { module: "Server-Side Web Development", grade: "C1" },
+    { module: "Experiential Learning", grade: "PS" },
   ],
   year4: [
     { module: "Module 8", grade: "Grade 1" },
@@ -49,7 +63,10 @@ function showYear(year) {
 
   /* Checks each button on each function call and sets aria pressed to true/false for styling what year is shown*/
   yearButtons.forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.id === `year${year}-button`));
+    button.setAttribute(
+      "aria-pressed",
+      String(button.id === `year${year}-button`),
+    );
   });
 }
 
