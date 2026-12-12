@@ -316,6 +316,12 @@ nav .dark-light:active {
   padding: 3rem 1.5rem;
 }
 
+#Projects h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
 .project-slide {
   display: flex;
   justify-content: center;
@@ -389,16 +395,16 @@ nav .dark-light:active {
 
 /* Placement Section */
 
-#Placement {
+#Experience {
   max-width: 71.75rem;
   margin: 0 auto;
   padding: 3rem 0;
 }
 
-#Experience {
-  max-width: 71.75rem;
-  margin: 0 auto;
-  padding: 3rem 0;
+#Experience h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+  font-weight: 700;
 }
 
 .timeline {
