@@ -52,7 +52,64 @@
           <li>Former Mastercard intern.</li>
           <li>Aspiring backend engineer.</li>
           <li>
-            <button type="submit" class="btn btn-primary">Hire Me!</button>
+            <button
+              command="show-modal"
+              commandfor="my-dialog"
+              class="btn btn-primary"
+            >
+              Hire Me!
+            </button>
+            <dialog id="my-dialog">
+              <div class="dialog-heading">
+                <h2>Contact Me</h2>
+                <button
+                  type="button"
+                  class="dialog-close"
+                  commandfor="my-dialog"
+                  command="close"
+                  aria-label="Close contact form"
+                >
+                <p>X</p>
+                </button>
+              </div>
+              <form class="contact-form modal-contact-form">
+                <div class="form-group">
+                  <label for="modalInputEmail">Email address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="modalInputEmail"
+                    aria-describedby="modalEmailHelp"
+                    placeholder="you@example.com"
+                  />
+                  <small id="modalEmailHelp" class="form-text"
+                    >We'll never share your email with anyone else.</small
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="modalMessage">Message</label>
+                  <textarea
+                    class="form-control"
+                    id="modalMessage"
+                    rows="5"
+                    placeholder="Write your message here..."
+                  ></textarea>
+                </div>
+                <div class="form-group form-check">
+                  <input
+                    type="checkbox"
+                    class="form-check-input"
+                    id="modalCheck"
+                  />
+                  <label class="form-check-label" for="modalCheck"
+                    >Send Email</label
+                  >
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Send Message
+                </button>
+              </form>
+            </dialog>
           </li>
         </ul>
       </div>
@@ -60,7 +117,7 @@
     </article>
 
     <article id="About">
-      <img src="images/michael_group.jpg" alt="Michael With Societies" />
+      <img src="images/michael_group.png" alt="Michael With Societies" />
       <div>
         <h2>About Me</h2>
         <ul>
@@ -209,7 +266,6 @@
                     <span class="badge">C#</span>
                     <span class="badge">Docker</span>
                   </div>
-                  <!-- I lost the repo URL for this project, it does exist I swear-->
                   <a
                     href="https://github.com/Mick-Murp/Blazor_CA3"
                     class="btn btn-primary"
@@ -240,7 +296,7 @@
     </article>
 
     <!-- Timeline Vertical line with cards of Work Experience-->
-    <article id="Placement">
+    <article id="Experience">
       <div class="timeline">
         <div class="timeline-container left">
           <div class="content">
@@ -324,37 +380,66 @@
     </article>
 
     <article id="Contact">
-      <form>
+      <div class="contact">
+        <h2>Contact Me</h2>
+        <p>Would you like to hire me? Shoot me an email.</p>
+      </div>
+      <form class="contact-form">
         <div class="form-group">
-          <label for="exampleInputEmail1">Email address</label>
+          <label for="InputEmail">Email address</label>
           <input
             type="email"
             class="form-control"
-            id="exampleInputEmail1"
+            id="InputEmail"
             aria-describedby="emailHelp"
+            placeholder="you@example.com"
           />
-          <small id="emailHelp" class="form-text text-muted"
+          <small id="emailHelp" class="form-text"
             >We'll never share your email with anyone else.</small
           >
         </div>
         <div class="form-group">
-          <label for="Message">Password</label>
-          <input type="text" class="form-control" id="Message" />
+          <label for="Message">Message</label>
+          <textarea
+            class="form-control"
+            id="Message"
+            rows="5"
+            placeholder="Write your message here..."
+          ></textarea>
         </div>
         <div class="form-group form-check">
-          <input type="checkbox" class="form-check-input" id="exampleCheck1" />
-          <label class="form-check-label" for="exampleCheck1">Send Email</label>
+          <input type="checkbox" class="form-check-input" id="Check" />
+          <label class="form-check-label" for="Check">Send Email</label>
         </div>
-        <button type="submit" class="btn btn-primary">Submit</button>
+        <button type="submit" class="btn btn-primary">Send Message</button>
       </form>
     </article>
 
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.4.1/dist/jquery.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"></script>
-  </body>
 
-  <footer id="Footer">
-    <p>This is a footer</p>
-  </footer>
+    <footer id="Footer">
+      <div class="footer-content">
+        <p>© 2026 Michael Murphy</p>
+        <div class="footer-actions">
+          <div class="footer-social-links">
+            <a
+              class="footer-social-link"
+              href="https://github.com/Mick-Murp"
+            >
+              <img src="images/github.png" alt="" />
+            </a>
+            <a
+              class="footer-social-link"
+              href="https://www.linkedin.com/"
+            >
+              <img src="images/linkedin.png" alt="" />
+            </a>
+          </div>
+          <a href="#Hero">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

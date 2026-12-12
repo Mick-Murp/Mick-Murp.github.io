@@ -9,7 +9,7 @@
 /* Carousel: https://getbootstrap.com/docs/4.0/components/carousel/ */
 /* Timeline: https://www.w3schools.com/howto/howto_css_timeline.asp */
 /* Achievements border left colour: https://www.w3schools.com/cssref/pr_border-left_color.php*/
-
+/* Modal Dialog: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog*/
 :root {
   color-scheme: light;
   --main-bg-color: #f2f0ef;
@@ -541,4 +541,238 @@ nav .dark-light:active {
 .achievement-card h3 {
   font-size: 1.25rem;
   font-weight: 700;
+}
+
+/* Contact Section */
+
+#Contact {
+  max-width: 68.75rem;
+  min-height: calc(100vh - var(--nav-height));
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  align-items: center;
+  gap: 4rem;
+}
+
+.contact h2 {
+  margin: 0 0 1rem;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.contact-heading p {
+  max-width: 26rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.contact-form {
+  padding: 2rem;
+  border: 0.0625rem solid var(--border-color);
+  border-radius: 1rem;
+  background: var(--surface-color);
+  box-shadow: var(--box-shadow);
+}
+
+.contact-form .form-group {
+  margin-bottom: 1.25rem;
+}
+
+.contact-form label {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.contact-form .form-control {
+  border: 0.0625rem solid var(--border-color);
+  border-radius: 0.6rem;
+  background: var(--main-bg-color);
+  color: var(--text-color);
+}
+
+.contact-form .form-control::placeholder {
+  color: var(--text-color);
+  opacity: 0.55;
+}
+
+.contact-form .form-control:focus {
+  border-color: var(--vanity-bg-color);
+  background: var(--surface-color);
+  color: var(--text-color);
+  box-shadow: 0 0 0 0.2rem rgba(107, 151, 151, 0.25);
+}
+
+.contact-form textarea.form-control {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.contact-form .form-text {
+  color: var(--text-color);
+  opacity: 0.75;
+}
+
+.contact-form .form-check {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-left: 0;
+}
+
+.contact-form .form-check-input {
+  position: static;
+  margin: 0 0.65rem 0 0;
+}
+
+.contact-form .form-check-label {
+  margin: 0;
+}
+
+.contact-form .btn-primary {
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: var(--button-bg-color);
+  color: var(--text-light);
+  font-weight: 700;
+}
+
+.contact-form .btn-primary:hover,
+.contact-form .btn-primary:focus-visible {
+  background: var(--button-hover-bg-color);
+}
+
+/* Contact Dialog */
+
+#my-dialog {
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  margin: auto;
+  padding: 0;
+  border: 0.0625rem solid var(--border-color);
+  border-radius: 1rem;
+  background: var(--surface-color);
+  color: var(--text-color);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+}
+
+#my-dialog::backdrop {
+  background: rgba(23, 27, 31, 0.68);
+  backdrop-filter: blur(0.25rem);
+}
+
+.dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 0.0625rem solid var(--border-color);
+}
+
+.dialog-heading h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.dialog-close {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--main-bg-color);
+  color: var(--text-color);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dialog-close:hover,
+.dialog-close:focus-visible {
+  background: var(--border-color);
+}
+
+.modal-contact-form {
+  width: 100%;
+  max-height: calc(100vh - 7rem);
+  margin: 0;
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow-y: auto;
+}
+
+.modal-contact-form textarea.form-control {
+  min-height: 7rem;
+  max-height: 12rem;
+}
+
+/* Footer */
+
+#Footer {
+  margin-top: 2rem;
+  border-top: 0.0625rem solid rgba(255, 255, 255, 0.24);
+  background: var(--vanity-bg-color);
+  color: var(--text-light);
+}
+
+.footer-content {
+  max-width: 68.75rem;
+  min-height: 6rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-content p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.footer-actions,
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-content a {
+  padding: 0.55rem 0.8rem;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.7);
+  border-radius: 0.5rem;
+  color: var(--text-light);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-content .footer-social-link {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.footer-social-link img {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.15rem;
+  object-fit: contain;
+}
+
+.footer-content a:hover,
+.footer-content a:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  color: var(--text-light);
 }
